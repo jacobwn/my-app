@@ -8,5 +8,4 @@ export default defineConfig({
   schema: "./lib/schema.ts",
   out: "./drizzle",
   dbCredentials: { url: process.env.DATABASE_URL! },
-  tablesFilter: ["favourite_foods"],
 });
