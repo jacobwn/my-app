@@ -22,7 +22,7 @@ export default function UploadPage() {
       setStatus("Loading preview…");
       const view = await fetch(`/api/images?key=${encodeURIComponent(key)}`);
       if (!view.ok) throw new Error(`Failed to get view link (${view.status})`);
-      setImageUrl((await view.json()).url);
+      setImageUrl((await view.json()).url); 
 
       setStatus("Done");
     } catch (err) {
